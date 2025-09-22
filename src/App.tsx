@@ -1,15 +1,15 @@
 import { useState } from 'react'
-import reactLogo from './assets/react.svg'
-import viteLogo from '/vite.svg'
 import './App.css'
-import { MyCheckbox } from './components/MyCheckbox'
+// import { MyCheckbox } from './components/MyCheckbox';
+import { MyPhrase } from './components/MyPhrase';
 
 function App() {
   const [count, setCount] = useState(0)
 
   return (
     <>
-     <MyCheckbox />
+     {/* <MyCheckbox /> */}
+     <MyPhrase />
     </>
   )
 }
